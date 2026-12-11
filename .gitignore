@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Added in repo cleanup: keep secrets and junk out of git
+.env
+.env.*
+!.env.example
